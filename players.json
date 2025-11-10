@@ -1,0 +1,38 @@
+{
+  "1426448119847063644": {
+    "balance": 186,
+    "bank": 0,
+    "energy": 100,
+    "happiness": 100,
+    "social": 100,
+    "day": 1,
+    "lastDaily": 0,
+    "inventory": {
+      "bread": 0
+    },
+    "hasGadget": false,
+    "hasCreditCard": false,
+    "loans": [],
+    "loanCounter": 0,
+    "hourlyLastProcessed": 1762758614593,
+    "pendingAction": null
+  },
+  "1436939148782080021": {
+    "balance": 2217,
+    "bank": 0,
+    "energy": 50,
+    "happiness": 45,
+    "social": 100,
+    "day": 2,
+    "lastDaily": 1762665775405,
+    "inventory": {
+      "energy_drink": 0
+    },
+    "hasGadget": false,
+    "hasCreditCard": false,
+    "loans": [],
+    "loanCounter": 0,
+    "hourlyLastProcessed": 1762758614593,
+    "pendingAction": null
+  }
+}

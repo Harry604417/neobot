@@ -1,0 +1,7 @@
+run = "node index.js"
+language = "nodejs"
+modules = ["nodejs-20"]
+
+[[ports]]
+localPort = 3000
+externalPort = 3000
